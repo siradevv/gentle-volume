@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gentle Volume: smaller volume steps for your Mac</title>
+  <meta name="description" content="A Mac menu bar app for loud desk speakers: smaller volume steps, a volume limit and a starting volume for each speaker.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="nav">
+      <a class="name" href="#"><img src="images/icon.png" alt="" width="40" height="40">Gentle Volume</a>
+      <a class="extra" href="#price">Price</a>
+      <a href="support.html">Support</a>
+    </div>
+
+    <section class="hero">
+      <div class="words">
+        <h1>Smaller volume steps for loud desk speakers</h1>
+        <p class="lead">One press of a volume key is often too much on powerful speakers. Gentle Volume makes each press about four times smaller, and lets you set a limit for each speaker.</p>
+        <div class="buttons">
+          <span class="button soon">Coming soon</span>
+          <a class="button plain" href="#price">See the price</a>
+        </div>
+        <small>For Macs with Apple silicon and macOS 26 or later.</small>
+      </div>
+
+      <div class="demo">
+        <svg viewBox="0 0 400 350" role="img" aria-label="A volume dial that compares Gentle Volume with the Mac’s own volume keys">
+          <defs>
+            <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fafafa"/><stop offset="1" stop-color="#c2c2c2"/></linearGradient>
+          </defs>
+          <g id="ticks" stroke-width="6" stroke-linecap="round"></g>
+          <g id="usual" style="transform-origin: 200px 200px">
+            <path d="M200 40 l-10 -20 h20 z" fill="#fff"/>
+          </g>
+          <ellipse cx="200" cy="214" rx="104" ry="102" fill="#000" opacity=".35"/>
+          <circle cx="200" cy="200" r="104" fill="url(#metal)"/>
+          <g id="knob" style="transform-origin: 200px 200px">
+            <line x1="200" y1="112" x2="200" y2="142" stroke="#2a2a2a" stroke-width="13" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <div class="levels" aria-live="polite">
+          <p class="gentle"><b id="gentle-level">16.5%</b><span>With Gentle Volume</span></p>
+          <p><b id="usual-level">31.3%</b><span>▼ Your Mac on its own</span></p>
+        </div>
+        <div class="keys">
+          <button id="down" type="button">Volume down</button>
+          <button id="up" type="button">Volume up</button>
+        </div>
+        <p class="note" id="note">Both started at 12.5%. 3 key presses so far.</p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="band">
+      <div class="inside settings">
+        <div class="window">
+          <picture>
+            <source srcset="images/menu-dark.png" media="(prefers-color-scheme: dark)">
+            <img src="images/menu-light.png" width="340" height="526" alt="The Gentle Volume menu, with a slider for the volume and switches for gentle volume keys, volume limit and starting volume">
+          </picture>
+        </div>
+        <div>
+          <h2>Three settings, saved for each speaker</h2>
+          <div class="list">
+            <div>
+              <h3>Gentle volume keys</h3>
+              <p>Each press moves 1, 1.5, 2 or 3%, or any step you choose from 0.5 to 6%. Your Mac moves 6.25%. Below 10%, where small changes are easiest to hear, the steps get smaller still.</p>
+            </div>
+            <div>
+              <h3>Volume limit</h3>
+              <p>Choose the loudest level a speaker may reach. If a key, an app or a slider goes past it, Gentle Volume turns it back down right away.</p>
+            </div>
+            <div>
+              <h3>Starting volume</h3>
+              <p>Begin at the same quiet level whenever the speaker connects or your Mac starts, whatever it was set to last time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band ruled">
+      <div class="inside">
+        <h2>Otherwise your Mac works as usual</h2>
+        <div class="facts">
+          <div><h3>Hold for a smooth glide</h3><p>Hold a volume key and the level glides up or down. Let go and it stops.</p></div>
+          <div><h3>Scroll on the icon</h3><p>Point at the icon in the menu bar and scroll to change the volume without the keyboard.</p></div>
+          <div><h3>See the level on screen</h3><p>The volume appears at the top of the screen for a moment, and even the smallest step shows.</p></div>
+          <div><h3>Only where you want it</h3><p>Use gentle keys on your desk speakers and normal keys on your headphones.</p></div>
+          <div><h3>Mute stays the same</h3><p>The mute key goes straight to macOS, as before.</p></div>
+          <div><h3>Off means off</h3><p>One switch turns everything off and hands the volume back to your Mac.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band dark">
+      <div class="inside split">
+        <div>
+          <h2>Your Mac will ask for one permission</h2>
+        </div>
+        <div>
+          <p>To change what the volume keys do, macOS wants you to give Gentle Volume broad access to your Mac, and it shows a serious warning. You should know that before you download it.</p>
+          <p><strong>What it’s used for:</strong> the volume keys, and only while a speaker uses gentle keys. Gentle Volume never receives what you type.</p>
+          <p><strong>If you’d rather not:</strong> the limit, the starting volume, the slider and scrolling all work without it.</p>
+          <p><a href="support.html#permission">How to allow the volume keys</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="top band" id="price">
+      <div class="inside price">
+        <div>
+          <h2>Pay once</h2>
+          <p class="amount">$9.99</p>
+          <p class="tax">Tax included, except in the US, Canada and India, where it is added at checkout.</p>
+          <p>Try everything free for 14 days, without a card or an account. After that, one payment and no subscription. One key works on up to 3 of your Macs. Not happy? <a href="refunds.html">Ask within 14 days</a> and you get your money back.</p>
+        </div>
+        <div class="buttons">
+          <span class="button soon">Coming soon</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="inside">
+      <nav aria-label="More">
+        <a href="support.html">Support</a>
+        <a href="updates.html">Updates</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="refunds.html">Refunds</a>
+        <a href="mailto:sira.dev@hotmail.com?subject=Gentle%20Volume">sira.dev@hotmail.com</a>
+      </nav>
+      <p>Made by an independent developer in Thailand. Mac and macOS are trademarks of Apple Inc. Gentle Volume is not affiliated with Apple.</p>
+    </div>
+  </footer>
+  <script src="demo.js"></script>
+</body>
+</html>
